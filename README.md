@@ -54,3 +54,8 @@ Resultado: 5.000
 * Separar em arquivos
 * Adicionar testes
 * Criar interface gráfica
+
+
+## 👨‍💻 Autor
+
+Desenvolvido como parte dos estudos em Python e desenvolvimento de software.
